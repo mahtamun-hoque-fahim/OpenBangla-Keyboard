@@ -6,7 +6,7 @@
 
 ++++
 <div align="center">
-<img src="https://github.com/OpenBangla/OpenBangla-Keyboard/raw/master/data/128.png" width="128" height="128" alt="ওপেনবাংলা কিবোর্ড">
+<img src="https://github.com/mahtamun-hoque-fahim/OpenBangla-Keyboard/raw/master/data/openbangla-repo-readme-header-bn.png" alt="ওপেনবাংলা কিবোর্ড">
 <h1>ওপেনবাংলা কিবোর্ড</h1>
 <p><a href="README.adoc"><b>Read in English</b></a></p>
 <p>
@@ -14,7 +14,7 @@
 <a href="https://github.com/OpenBangla/OpenBangla-Keyboard/releases"><img src="https://img.shields.io/github/downloads/OpenBangla/OpenBangla-Keyboard/total.svg?label=GitHub%20Downloads" alt="GitHub Downloads"></a>
 </p>
 
-<p><b>ওপেনবাংলা কিবোর্ড</b> গ্নু/লিনাক্স ভিত্তিক অপারেটিং সিস্টেমগুলোর জন্য একটি উন্মুক্ত, ইউনিকোড সাপোর্টেড এবং পূর্ণাঙ্গ বাংলা লেখার  ইনপুট মেথড।</p>
+<p><b>ওপেনবাংলা কিবোর্ড</b> গ্নু/লিনাক্স ভিত্তিক অপারেটিং সিস্টেমগুলোর জন্য একটি উন্মুক্ত, ইউনিকোড সাপোর্টেড এবং পূর্ণাঙ্গ বাংলা টাইপ করার ইনপুট মেথড।</p>
 <p>অভ্র ফোনেটিক, প্রভাত, মুনীর অপ্টিমা, জাতীয়সহ জনপ্রিয় সব লেআউট এতে আছে। দ্রুত লেখার জন্য আছে বানান সংশোধন আর স্বয়ংক্রিয় টাইপিং সুবিধা।</p>
 <p><a href="https://www.omicronlab.com/avro-keyboard.html">অভ্র কিবোর্ডের</a> প্রায় সব ফিচারই এখানে পাওয়া যায়। তাই অভ্রর ব্যবহারকারীরা লিনাক্সে এসেও নিজের চেনা পরিবেশ পাবেন।</p>
 </div>
@@ -230,6 +230,6 @@ sudo make install
 
 == লাইসেন্স
 
-এই প্রজেক্ট link:https://opensource.org/licenses/GPL-3.0[জিপিএল ৩] লাইসেন্সের নিয়মের অধীনে প্রকাশ করা হয়েছে ।
+এই প্রজেক্ট link:https://opensource.org/licenses/GPL-3.0[জিপিএল ৩] লাইসেন্সের নিয়মের অধীনে প্রকাশিত।
 
 তৈরি করেছেন link:https://github.com/mominul[মোহাম্মদ মোমিনুল হক] এবং link:https://github.com/OpenBangla/OpenBangla-Keyboard/graphs/contributors[অন্যান্য অংশগ্রহণকারীরা]।
