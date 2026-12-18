@@ -10,6 +10,7 @@
 <p>
 <img src="https://github.com/mahtamun-hoque-fahim/OpenBangla-Keyboard/raw/master/data/openbangla-repo-readme-header-en.png">
 </p>
+<h1>OpenBangla Keyboard </h1>
 <p><a href="README.bn.adoc"><b>বাংলায় পড়ুন</b></a></p>
 <p>
 <a href="https://github.com/OpenBangla/OpenBangla-Keyboard/actions?query=workflow%3ACI+branch%3Amaster"><img src="https://github.com/OpenBangla/OpenBangla-Keyboard/workflows/CI/badge.svg" alt="CI"></a>
