@@ -1,4 +1,4 @@
-= OpenBangla Keyboard (OBK)
+= 
 :toc: macro
 :toc-title: Table of Contents
 :toclevels: 2
