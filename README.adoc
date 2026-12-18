@@ -8,17 +8,20 @@
 ++++
 <div align="center">
 <p>
-<img src="https://github.com/mahtamun-hoque-fahim/OpenBangla-Keyboard/raw/master/data/openbangla-repo-readme-header-en.png" alt="Banner of OpenBangla Keyboard>
+<img src="https://github.com/mahtamun-hoque-fahim/OpenBangla-Keyboard/raw/master/data/openbangla-repo-readme-header-en.png" alt="Banner of OpenBangla Keyboard">
 </p>
-<h1>OpenBangla Keyboard </h1>
+<h1>OpenBangla Keyboard</h1>
 <p><a href="README.bn.adoc"><b>বাংলায় পড়ুন</b></a></p>
 <p>
 <a href="https://github.com/OpenBangla/OpenBangla-Keyboard/actions?query=workflow%3ACI+branch%3Amaster"><img src="https://github.com/OpenBangla/OpenBangla-Keyboard/workflows/CI/badge.svg" alt="CI"></a>
 <a href="https://github.com/OpenBangla/OpenBangla-Keyboard/releases"><img src="https://img.shields.io/github/downloads/OpenBangla/OpenBangla-Keyboard/total.svg?label=GitHub%20Downloads" alt="GitHub Downloads"></a>
 </p>
-<p><b>OpenBangla Keyboard</b> is an open source, Unicode compliant Bangla input method for GNU/Linux systems. It is a full-fledged input method with typing automation tools, and it includes many popular typing methods such as Avro Phonetic, Probhat, Munir Optima and National (Jatiya).</p>
+<p><b>OpenBangla Keyboard</b> is an open source, Unicode compliant Bangla input method for GNU/Linux systems. It is a full-fledged input method with typing tools with autocorrection, and it includes many popular typing methods such as Avro Phonetic, Probhat, Munir Optima and National (Jatiya).</p>
 <p>Most features of <a href="https://www.omicronlab.com/avro-keyboard.html">Avro Keyboard</a> are present in OpenBangla Keyboard, so Avro Keyboard users will feel right at home on Linux.</p>
 </div>
+<hr>
+
+<div>
 ++++
 
 TIP: If you like this project, please give it a star on GitHub.
