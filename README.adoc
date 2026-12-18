@@ -8,7 +8,7 @@
 ++++
 <div align="center">
 <p>
-<img src="https://github.com/mahtamun-hoque-fahim/OpenBangla-Keyboard/raw/master/data/openbangla-repo-readme-header-en.png">
+<img src="https://github.com/mahtamun-hoque-fahim/OpenBangla-Keyboard/raw/master/data/openbangla-repo-readme-header-en.png" alt="Banner of OpenBangla Keyboard>
 </p>
 <h1>OpenBangla Keyboard </h1>
 <p><a href="README.bn.adoc"><b>বাংলায় পড়ুন</b></a></p>
